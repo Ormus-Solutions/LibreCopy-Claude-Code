@@ -3,12 +3,14 @@
 ## [Unreleased]
 
 ### Added
+- An `ai-tells` skill in the `style-guides` plugin: it reviews a doc and flags five AI writing tells (em dash overuse, adjective stacks, soft closes, triple-bullet cataloging, generic prose), each with a detection hint and a before and after example. It flags em dash overuse instead of deleting every em dash. The pack now has 29 skills (#14, closes #7, seals K-12).
 - An Install section in 20 plugin READMEs (every plugin except `libre-copy-hooks`), with the one-step line `/plugin install <plugin> --marketplace Ormus-Solutions/LibreCopy-Claude-Code`, the same line for a terminal, and the two-step path for Claude Code older than 2.1.275.
 
 ### Changed
 - Install lines, links, badges and clone URLs name the repo's current owner, `Ormus-Solutions/LibreCopy-Claude-Code`, in `README.md`, `QUICK_START.md`, `CONTRIBUTING.md`, `setup.sh`, the `homepage` and `repository` of all 21 `plugin.json` files, and the `verify-libre-copy` skill. The `README.md` links to ten sibling repos that moved name the new owner too.
 
 ### Fixed
+- The Dashes rule in the `style-guide-architect` template no longer tells Claude to use em dashes for parenthetical statements. It defaults to commas, parentheses, or a new sentence, keeps the em dash where it is the correct mark, and treats em dash overuse as an AI writing tell, as the README does (#12, seals K-11).
 - `CONTRIBUTING.md`, `scripts/check.sh` and the `verify-libre-copy` skill no longer say that CI runs the checks, and no longer point to the removed `.github/workflows/check.yml`. They say that no hosted service runs them: `bash scripts/check.sh` is the one check, run by a contributor before a pull request and by a maintainer before a merge.
 
 ## [1.1.0] - 2026-09-30
