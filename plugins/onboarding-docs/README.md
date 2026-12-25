@@ -27,6 +27,14 @@ Creates first-time user documentation that gets developers and users to their fi
 |-------|-------------|
 | `onboarding-patterns` | TTFS optimization, quickstart structure, expected output, prerequisites table, anti-patterns |
 
+## Install
+
+```
+/plugin install onboarding-docs --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install onboarding-docs --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install onboarding-docs@libre-copy`.
+
 ## Quick Start
 
 ```bash

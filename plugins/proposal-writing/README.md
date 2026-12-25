@@ -27,6 +27,14 @@ Produces technical proposals that get approved rather than blocked. Focuses on p
 |-------|-------------|
 | `proposal-patterns` | Problem-first structure, alternatives quality bar, success metrics, anti-patterns |
 
+## Install
+
+```
+/plugin install proposal-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install proposal-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install proposal-writing@libre-copy`.
+
 ## Quick Start
 
 ```bash

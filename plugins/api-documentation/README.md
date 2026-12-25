@@ -11,6 +11,14 @@
 - **Skill**: `api-doc-patterns`: writing individual operations inside an OpenAPI spec
 - **Skill**: `openapi-patterns`: OpenAPI 3.x structure, naming, schemas, and auth schemes
 
+## Install
+
+```
+/plugin install api-documentation --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install api-documentation --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install api-documentation@libre-copy`.
+
 ## Key capabilities
 
 - **Structure (Diátaxis-aware)**: Reference (precise), Tutorial (first experience), How-to (specific task), Explanation (concept)

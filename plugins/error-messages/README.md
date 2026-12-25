@@ -27,6 +27,14 @@ Transforms vague error messages into clear, actionable, standards-compliant erro
 |-------|-------------|
 | `error-message-patterns` | Three-part error anatomy, RFC 7807 structure, HTTP status code semantics, anti-patterns |
 
+## Install
+
+```
+/plugin install error-messages --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install error-messages --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install error-messages@libre-copy`.
+
 ## Quick Start
 
 ```bash

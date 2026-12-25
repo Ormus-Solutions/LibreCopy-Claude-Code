@@ -28,6 +28,14 @@ Transforms git history and PR labels into structured, human-readable changelogs.
 |-------|-------------|
 | `changelog-patterns` | Keep a Changelog categories, entry grammar, SemVer mapping, anti-patterns |
 
+## Install
+
+```
+/plugin install changelog-management --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install changelog-management --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install changelog-management@libre-copy`.
+
 ## Quick Start
 
 ```bash

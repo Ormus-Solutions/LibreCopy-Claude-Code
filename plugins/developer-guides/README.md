@@ -29,6 +29,14 @@ Creates developer-facing documentation that maps to user needs via the Diátaxis
 |-------|-------------|
 | `devguide-patterns` | Diátaxis in practice, code example best practices, prerequisite tables, expected output, plus developer journey mapping, getting started anatomy, and contributing guide structure |
 
+## Install
+
+```
+/plugin install developer-guides --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install developer-guides --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install developer-guides@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -29,6 +29,14 @@ Most tutorials fail at step 3. The learner hits an error with no troubleshooting
 | `tutorial-patterns` | Working state principle, atomic steps, expected output, checkpoints, anti-patterns |
 | `tutorial-structures` | Diátaxis framework, structure patterns (Build/Fix/Compare/Migrate), step design rules |
 
+## Install
+
+```
+/plugin install tutorial-creation --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install tutorial-creation --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install tutorial-creation@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -27,6 +27,14 @@ A runbook is only useful if an engineer under stress can follow it without calli
 |-------|-------------|
 | `runbook-patterns` | 3AM test, command documentation, escalation gates, postmortem template |
 
+## Install
+
+```
+/plugin install runbook-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install runbook-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install runbook-writing@libre-copy`.
+
 ## Quick Start
 
 ```bash

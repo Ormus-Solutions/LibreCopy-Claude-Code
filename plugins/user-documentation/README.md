@@ -28,6 +28,14 @@ User documentation serves a different audience than developer documentation. Use
 |-------|-------------|
 | `user-doc-patterns` | Task-first titles, vocabulary rules, article types, screenshot guidelines, anti-patterns |
 
+## Install
+
+```
+/plugin install user-documentation --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install user-documentation --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install user-documentation@libre-copy`.
+
 ## Quick Start
 
 ```bash

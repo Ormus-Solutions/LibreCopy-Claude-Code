@@ -27,6 +27,14 @@ Produces knowledge bases that users can actually find answers in. Addresses the 
 |-------|-------------|
 | `kb-patterns` | Article title patterns, taxonomy, article lifecycle, search optimization, anti-patterns |
 
+## Install
+
+```
+/plugin install knowledge-bases --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install knowledge-bases --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install knowledge-bases@libre-copy`.
+
 ## Quick Start
 
 ```bash
