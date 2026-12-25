@@ -11,7 +11,7 @@ A user installs LibreCopy-Claude-Code plugins with the Grok Build CLI, which rea
 
 ## How to get to it (user POV)
 
-- From a terminal: `grok plugin marketplace add HermeticOrmus/LibreCopy-Claude-Code`, then `grok plugin install api-documentation@LibreCopy-Claude-Code --trust`.
+- From a terminal: `grok plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `grok plugin install api-documentation@LibreCopy-Claude-Code --trust`.
 - From a clone: `grok plugin marketplace add <checkout>`, then `grok plugin install api-documentation@<checkout folder name> --trust`.
 
 ## Driving it with control-libre-copy

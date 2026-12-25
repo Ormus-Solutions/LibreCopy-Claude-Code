@@ -11,8 +11,8 @@ A user adds LibreCopy-Claude-Code as a plugin marketplace in Claude Code and ins
 
 ## How to get to it (user POV)
 
-- Inside Claude Code: `/plugin marketplace add HermeticOrmus/LibreCopy-Claude-Code`, then `/plugin install api-documentation@libre-copy`.
-- From a terminal: `claude plugin marketplace add HermeticOrmus/LibreCopy-Claude-Code`, then `claude plugin install api-documentation@libre-copy`.
+- Inside Claude Code: `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install api-documentation@libre-copy`.
+- From a terminal: `claude plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `claude plugin install api-documentation@libre-copy`.
 - `/plugin` inside Claude Code opens the plugin manager to browse the rest of the pack.
 
 ## Driving it with control-libre-copy
@@ -29,5 +29,5 @@ Preconditions:
 ## Gotchas
 
 - The marketplace name is `libre-copy` (from `.claude-plugin/marketplace.json`), not the repo name. `<plugin>@LibreCopy-Claude-Code` fails in Claude Code.
-- Installing from `HermeticOrmus/LibreCopy-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
+- Installing from `Ormus-Solutions/LibreCopy-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
 - Claude Code loads new plugins at the next session start. The proof is the list and details read back, not a live session.
