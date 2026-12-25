@@ -27,6 +27,7 @@ A style guide is only useful if writers actually follow it. This plugin produces
 | Skill | Description |
 |-------|-------------|
 | `style-guide-frameworks` | Industry guide comparison, Vale config, reading level targets, voice vs. tone |
+| `ai-tells` | AI writing tells (em dash overuse, adjective stacks, soft closes, triple bullets, generic prose), each with a before and after |
 | `style-guide-patterns` | 10-rule principle, do/don't pairs, terminology governance, Vale rules |
 
 ## Install
