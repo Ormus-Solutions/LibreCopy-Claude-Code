@@ -29,6 +29,14 @@ Covers functional specs, interface contracts, RFC format, state machine document
 |-------|-------------|
 | `spec-writing-patterns` | Testability test, Gherkin criteria, interface contracts, state machines, anti-patterns |
 
+## Install
+
+```
+/plugin install specification-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install specification-writing --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install specification-writing@libre-copy`.
+
 ## Quick Start
 
 ```bash

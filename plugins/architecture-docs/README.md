@@ -30,6 +30,14 @@ Captures the "why" of architectural decisions (ADRs) and the "what" of system st
 | `adr-templates` | ADR formats (Nygard, MADR), status lifecycle, when to write one |
 | `arch-doc-patterns` | C4 naming conventions, audience-level mapping, Mermaid syntax, arc42 section priorities |
 
+## Install
+
+```
+/plugin install architecture-docs --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install architecture-docs --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install architecture-docs@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -27,6 +27,14 @@ Provides strategic tooling for documentation systems: content auditing to identi
 |-------|-------------|
 | `content-strategy-patterns` | Diátaxis quadrants, ROT analysis, navigation principles, versioning strategies, metrics |
 
+## Install
+
+```
+/plugin install content-strategy --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install content-strategy --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install content-strategy@libre-copy`.
+
 ## Quick Start
 
 ```bash

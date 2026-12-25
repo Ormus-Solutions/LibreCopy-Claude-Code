@@ -29,6 +29,14 @@ Transforms undocumented or poorly documented code into well-documented source wi
 | `docstring-patterns` | Language-specific syntax: JSDoc, Google Python, NumPy, rustdoc, godoc with concrete examples |
 | `code-comment-patterns` | Why vs what principle, when to comment, TODO standards, anti-patterns |
 
+## Install
+
+```
+/plugin install code-comments --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install code-comments --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install code-comments@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -31,6 +31,14 @@ Covers tutorials, deep dives, case studies, comparisons, and release announcemen
 | `blog-structures` | Article type structures, code example guidelines, engagement metrics |
 | `tech-blogging-patterns` | Developer reading pattern, before/after, specificity standard, anti-patterns |
 
+## Install
+
+```
+/plugin install technical-blogging --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install technical-blogging --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install technical-blogging@libre-copy`.
+
 ## Quick Start
 
 ```bash

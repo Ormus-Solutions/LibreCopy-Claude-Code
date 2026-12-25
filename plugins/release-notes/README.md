@@ -29,6 +29,14 @@ The same code change means different things to different people. An API signatur
 | `release-note-formats` | Templates for GitHub releases, changelogs, blog posts, in-app notifications |
 | `release-note-patterns` | Audience-first writing, breaking change pattern, deprecation pattern, anti-patterns |
 
+## Install
+
+```
+/plugin install release-notes --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install release-notes --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install release-notes@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -30,6 +30,14 @@ Covers README generation for libraries, CLIs, services, and monorepos; badge sel
 |-------|-------------|
 | `readme-patterns` | 5-second test, README pyramid, badge selection, copy-paste test, anti-patterns, and README templates by project type |
 
+## Install
+
+```
+/plugin install readme-engineering --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install readme-engineering --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install readme-engineering@libre-copy`.
+
 ## Quick Start
 
 ```bash

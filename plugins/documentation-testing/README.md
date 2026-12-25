@@ -27,6 +27,14 @@ Applies software testing principles to documentation. The documentation testing 
 |-------|-------------|
 | `doc-testing-patterns` | Testing pyramid, doctest patterns, Vale rules, link checker config, markdownlint rules |
 
+## Install
+
+```
+/plugin install documentation-testing --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install documentation-testing --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install documentation-testing@libre-copy`.
+
 ## Quick Start
 
 ```bash

@@ -29,6 +29,14 @@ A style guide is only useful if writers actually follow it. This plugin produces
 | `style-guide-frameworks` | Industry guide comparison, Vale config, reading level targets, voice vs. tone |
 | `style-guide-patterns` | 10-rule principle, do/don't pairs, terminology governance, Vale rules |
 
+## Install
+
+```
+/plugin install style-guides --marketplace Ormus-Solutions/LibreCopy-Claude-Code
+```
+
+From a terminal: `claude plugin install style-guides --marketplace Ormus-Solutions/LibreCopy-Claude-Code`. This one step needs Claude Code 2.1.275 or later; on an older version run `/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code`, then `/plugin install style-guides@libre-copy`.
+
 ## Quick Start
 
 ```bash
