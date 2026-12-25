@@ -49,7 +49,7 @@ Twenty plugins covering API docs, READMEs, runbooks, technical blogs, internal p
 
 ⭐ = depth-complete. Remaining 19 shell-improved.
 
-The 20 plugins carry 31 agents, 22 slash commands, and 28 skills. Where a plugin has more than one agent, command, or skill, each does a different job and its description says which to pick (for example `/api-docs` designs a whole docs set, while `/api-doc` generates reference docs from code). A 21st plugin, `libre-copy-hooks`, is optional and adds hooks instead (see below).
+The 20 plugins carry 31 agents, 22 slash commands, and 29 skills. Where a plugin has more than one agent, command, or skill, each does a different job and its description says which to pick (for example `/api-docs` designs a whole docs set, while `/api-doc` generates reference docs from code). A 21st plugin, `libre-copy-hooks`, is optional and adds hooks instead (see below).
 
 ## Quick start
 
