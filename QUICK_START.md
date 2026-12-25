@@ -3,14 +3,14 @@
 Inside Claude Code:
 
 ```
-/plugin marketplace add HermeticOrmus/LibreCopy-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code
 /plugin install api-documentation@libre-copy
 ```
 
 Or from a clone, installing every plugin through the Claude Code CLI:
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreCopy-Claude-Code.git ~/projects/LibreCopy-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreCopy-Claude-Code.git ~/projects/LibreCopy-Claude-Code
 cd ~/projects/LibreCopy-Claude-Code
 ./setup.sh
 ```
@@ -20,10 +20,10 @@ cd ~/projects/LibreCopy-Claude-Code
 Grok Build reads the same plugin folders. Add the marketplace and install a plugin, or install one plugin straight from its folder:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreCopy-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreCopy-Claude-Code
 grok plugin install api-documentation@LibreCopy-Claude-Code --trust
 # or, without the marketplace:
-grok plugin install HermeticOrmus/LibreCopy-Claude-Code#plugins/api-documentation --trust
+grok plugin install Ormus-Solutions/LibreCopy-Claude-Code#plugins/api-documentation --trust
 ```
 
 From a clone, `./setup.sh --grok` installs every plugin through the `grok` CLI. Start a new Grok session to load them. The `libre-copy-hooks` plugin uses a hook format Grok supports, but it has not been verified in a live Grok session.

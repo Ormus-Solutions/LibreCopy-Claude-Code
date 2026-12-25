@@ -12,7 +12,7 @@ A user who cloned LibreCopy-Claude-Code runs `./setup.sh` to register the checko
 
 ## How to get to it (user POV)
 
-- `git clone https://github.com/HermeticOrmus/LibreCopy-Claude-Code.git`, then `cd LibreCopy-Claude-Code` and `./setup.sh`.
+- `git clone https://github.com/Ormus-Solutions/LibreCopy-Claude-Code.git`, then `cd LibreCopy-Claude-Code` and `./setup.sh`.
 - `./setup.sh --list`, `./setup.sh --only api-documentation`, `./setup.sh --grok`, `./setup.sh --uninstall`.
 - `./setup.sh --help` prints the options.
 
