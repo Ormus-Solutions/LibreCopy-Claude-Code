@@ -76,7 +76,8 @@ Our voice is: **clear, confident, and helpful**.
 - **Periods**: No periods at the end of list items unless they are complete sentences
 - **Colons**: Lowercase after colons in running text
 - **Code in prose**: Use backticks for code: \`functionName()\`, not "functionName()"
-- **Dashes**: Use em dashes (--) for parenthetical statements
+- **Dashes**: For a parenthetical statement, default to commas, parentheses, or a new sentence
+- **Em dashes**: Allowed where an em dash is the correct mark; many of them on one page is an AI writing tell, so flag the overuse instead of deleting every em dash
 
 ### Numbers
 - Spell out one through nine; use numerals for 10 and above
