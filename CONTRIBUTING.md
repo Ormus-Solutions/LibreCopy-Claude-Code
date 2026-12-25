@@ -52,7 +52,7 @@ claude plugin validate .
 claude plugin validate ./plugins/<name>
 ```
 
-Install from your clone into a throwaway config, the way CI does, and list what the plugin ships (commands show up under Skills):
+Install from your clone into a throwaway config, the way `scripts/check.sh` does, and list what the plugin ships (commands show up under Skills):
 
 ```bash
 export CLAUDE_CONFIG_DIR=$(mktemp -d)
@@ -63,6 +63,6 @@ claude plugin details <name>@libre-copy
 
 Open a new shell afterwards, or `unset CLAUDE_CONFIG_DIR`, so your own config is untouched.
 
-CI ([`.github/workflows/check.yml`](.github/workflows/check.yml), running `bash scripts/check.sh`) runs the same checks on every pull request: it validates the marketplace and every plugin, then installs all of them into a clean config. A first-time contributor's CI run waits until a maintainer approves it.
+No hosted service runs the checks. The one check is `bash scripts/check.sh`: run it before you open a pull request, and a maintainer runs it again before a merge. It validates the marketplace and every plugin with Claude Code and Grok Build, then installs all of them into scratch configs that are removed on exit. It needs `claude`, `grok`, `jq`, `git` and `python3` on PATH.
 
 `feat/`, `fix/`, `deepen/<plugin>`. MIT, no CLA.
